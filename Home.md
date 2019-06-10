@@ -44,6 +44,6 @@ Below are the input and output for the program respectively
 This is the Project Object Model.It has the details of the project and the configuration information for the Maven to build the project such as Dependencies, Build directory, Source directory etc.Maven uses this POM file to linking the dependencies and executing the goal.
 ![](https://github.com/RajeshwariCh/ICP2-BDP/blob/master/icp2.1.PNG)
 
-### Reference
+### References
 https://maven.apache.org/guides/introduction/introduction-to-the-pom.html
 https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
