@@ -4,7 +4,7 @@
 ### NAME : RAJESHWARI CHOLLETI
 ### CLASS ID : 05
 ***
-### `OBJECTIVE : MAP REDUCE PROGRAM TO CALCULATE WORDCOUNT, EVENODD, CHARACTER COUNT`
+### `OBJECTIVE :PROGRAM TO CALCULATE WORDCOUNT, EVENODD, CHARACTER-COUNT USING THE CONCEPT OF MAP-REDUCE`
 ### MAP REDUCE
 
 Map Reduce basically has a Mapper and a Reducer function. All the programs below use the same concept of Map Reduce. Mapper function divides the given Key-Value pair to intermediate Key-Value pair. It reads each line and splits the lines into tokens. Reducer function reduces them into smaller set of values. It gives the count in Key Value pairs. I have used 2 separate files, 1 for input and another for output. Same concept is used for all the the programs
