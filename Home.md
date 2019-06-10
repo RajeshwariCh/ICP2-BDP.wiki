@@ -37,4 +37,6 @@ Code Snippets
 ![](https://github.com/RajeshwariCh/ICP2-BDP/blob/master/extra4.PNG)
 
 ### POM.xml
+
+This helps in linking and loading the Maven dependencies.
 ![](https://github.com/RajeshwariCh/ICP2-BDP/blob/master/icp2.1.PNG)
